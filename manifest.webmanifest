@@ -1,0 +1,11 @@
+{
+  "name": "AZ Video Pro",
+  "short_name": "AZ Video Pro",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "description": "معالجة فيديو محلية وتجهيز مقاطع تيك توك وسناب شات"
+}
